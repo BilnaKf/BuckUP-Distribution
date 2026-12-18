@@ -1,7 +1,7 @@
 {
   "name": "BuckUp Official",
   "identifier": "com.buckup.source",
-  "sourceURL": "https://BilnaKf.github.io/BuckUP/side-store.json",
+  "sourceURL": "https://BilnaKf.github.io/BuckUP-Distribution/side-store.json",
   "apps": [
     {
       "name": "BuckUp",
@@ -9,7 +9,7 @@
       "developerName": "BuckUp",
       "subtitle": "Gère ton argent avec clarté",
       "localizedDescription": "BuckUp suit les comptes, dépenses, revenus, objectifs, abonnements et habitudes financières en conservant les données localement.",
-      "iconURL": "https://BilnaKf.github.io/BuckUP/assets/images/buckup-logo.png",
+      "iconURL": "https://BilnaKf.github.io/BuckUP-Distribution/assets/images/buckup-logo.png",
       "tintColor": "FFB52C",
       "permissions": [
         {
@@ -20,13 +20,13 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.5",
-          "date": "2026-12-18T22:41:35.510Z",
-          "downloadURL": "https://github.com/BilnaKf/BuckUP/releases/download/v1.0.5/BuckUp.ipa",
-          "size": 15176691,
-          "sha256": "b6647bbc98c2ebbac4de0d3585ea5e22f65c48bcaf47eebc5c28346bd2d42f2c",
+          "version": "1.0.6",
+          "date": "2026-12-18T22:52:05.305Z",
+          "downloadURL": "https://BilnaKf.github.io/BuckUP-Distribution/releases/BuckUp.ipa",
+          "size": 15176692,
+          "sha256": "f1ae179cb9606a7be44311151cb1269b48d9377038a68de8585ec11c77c42471",
           "minOSVersion": "15.0",
-          "localizedDescription": "Version 1.0.5 de BuckUp."
+          "localizedDescription": "Version 1.0.6 de BuckUp."
         }
       ]
     }

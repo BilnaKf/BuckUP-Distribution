@@ -1,8 +1,8 @@
 {
   "product": "BuckUp",
-  "version": "1.0.5",
-  "runtimeVersion": "1.0.5",
-  "publishedAt": "2026-12-18T22:41:35.510Z",
+  "version": "1.0.6",
+  "runtimeVersion": "1.0.6",
+  "publishedAt": "2026-12-18T22:52:05.305Z",
   "status": "stable",
   "mandatory": false,
   "releaseNotes": [
@@ -12,9 +12,9 @@
   "artifacts": {
     "ios": {
       "available": true,
-      "url": "https://github.com/BilnaKf/BuckUP/releases/download/v1.0.5/BuckUp.ipa",
-      "sha256": "b6647bbc98c2ebbac4de0d3585ea5e22f65c48bcaf47eebc5c28346bd2d42f2c",
-      "size": 15176691
+      "url": "https://BilnaKf.github.io/BuckUP-Distribution/releases/BuckUp.ipa",
+      "sha256": "f1ae179cb9606a7be44311151cb1269b48d9377038a68de8585ec11c77c42471",
+      "size": 15176692
     },
     "android": {
       "available": false,
